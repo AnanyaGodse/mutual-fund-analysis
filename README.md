@@ -22,7 +22,7 @@ The resulting Zerodha basket, created in July 2025, has shown stronger performan
          '3Y': 0.20,
          '5Y': 0.20,
          'Sharpe Ratio': 0.20,
-         "Jension's Alpha": 0.15,
+         "Jensen's Alpha": 0.15,
          "Treynor's Ratio": 0.10,
          'Standard Deviation': 0.10,
          'Crisil Rating': 0.05
